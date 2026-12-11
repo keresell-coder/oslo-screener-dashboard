@@ -238,9 +238,9 @@
         <h1>Oslo Screener Dashboard</h1>
         <div class="header-meta">
             Screener data: 10 December 2026<br>
-          Source generated: 11 Dec 2026 08:04 UTC<br>
-          Generated: 11 Dec 2026 08:36 UTC
-          &nbsp;·&nbsp; Source: GitHub Pages (degraded; completed session 2026-12-10; current observations 1/199)
+          Source generated: 11 Dec 2026 23:19 UTC<br>
+          Generated: 11 Dec 2026 23:20 UTC
+          &nbsp;·&nbsp; Source: GitHub Pages (blocked; completed session 2026-12-11; current observations 0/199)
         </div>
       </div>
       <div class="summary-bar">
@@ -248,7 +248,7 @@
         <span class="chip chip-sell">SELL 0</span>
         <span class="chip chip-wbuy">BUY-watch 0</span>
         <span class="chip chip-wsell">SELL-watch 0</span>
-        <span class="chip chip-total">1 screened</span>
+        <span class="chip chip-total">0 screened</span>
       </div>
     </div>
   </div>
@@ -256,11 +256,11 @@
 
 <main class="container">
   <div id="trust-banner" role="status" class="source-status-section">
-    <strong>DEGRADED</strong> · expected completed session 2026-12-10.
-    Current observations 1/199;
-    excluded 198.
+    <strong>BLOCKED</strong> · expected completed session 2026-12-11.
+    Current observations 0/199;
+    excluded 199.
+    Signals withheld: current_coverage_below_minimum.
     
-    News coverage incomplete; check issuer announcements before any decision.
     <p>Checking observation freshness for this visit… <a href="health.json">Source health</a></p>
   </div>
   <noscript><p>Enable JavaScript to verify source health before displaying technical candidates.</p></noscript>
@@ -281,7 +281,7 @@
       <span class="section-count">0 stocks</span>
     </summary>
     
-    <div class="empty-state">No BUY setups in the verified snapshot.</div>
+    <div class="empty-state">Signals withheld because source data is blocked.</div>
     
   </details>
 
@@ -292,7 +292,7 @@
       <span class="section-count">0 stocks</span>
     </summary>
     
-    <div class="empty-state">No SELL setups in the verified snapshot.</div>
+    <div class="empty-state">Signals withheld because source data is blocked.</div>
     
   </details>
 
@@ -311,7 +311,7 @@
       SMA50/MACD support changes the confirmation count, not that rule.
     </p>
     
-    <div class="empty-state">No BUY-watch candidates in the verified snapshot.</div>
+    <div class="empty-state">Candidates withheld because source data is blocked.</div>
     
   </details>
 
@@ -330,7 +330,7 @@
       SMA50/MACD support changes the confirmation count, not that rule.
     </p>
     
-    <div class="empty-state">No SELL-watch candidates in the verified snapshot.</div>
+    <div class="empty-state">Candidates withheld because source data is blocked.</div>
     
   </details>
 
@@ -343,7 +343,7 @@
         ✕
       </span>
       <span>Screener (oslo-screener)</span>
-      <span class="source-detail">— degraded; completed session 2026-12-10; current observations 1/199</span>
+      <span class="source-detail">— blocked; completed session 2026-12-11; current observations 0/199</span>
     </div>
     
     <div class="source-row">
@@ -398,7 +398,7 @@
 
 </main>
 <script>
-const renderedSnapshot = "bc6625057f124238bf01e4ba54e7c8c2";
+const renderedSnapshot = "d95d3d62d5c24261913bf09e80daf578";
 const banner = document.getElementById('trust-banner');
 const initialBanner = banner.innerHTML;
 async function verifyObservationHealth() {
