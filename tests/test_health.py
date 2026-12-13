@@ -12,7 +12,7 @@ import pytest
 import requests
 
 import generate
-from market_health import SCHEMA, evaluate_snapshot
+from market_health import SCHEMA, evaluate_snapshot, last_ose_trading_day
 from validate_dashboard import validate
 
 NOW = dt.datetime.fromisoformat('2026-09-08T18:00:00+02:00')
@@ -253,3 +253,27 @@ def test_requested_snapshot_rejects_otherwise_coherent_old_sources(monkeypatch):
     monkeypatch.setattr(generate.requests, 'get', lambda url, **kw: Response(json_data=manifest) if url.endswith('health.json') else Response(text=text))
     with pytest.raises(RuntimeError, match='does not match requested snapshot_id'):
         generate.fetch_screener_csv()
+
+@pytest.mark.parametrize("moment,expected", [
+    ("2027-01-01T18:00:00+01:00", "2026-12-30"),
+    ("2027-01-04T16:44:59+01:00", "2026-12-30"),
+    ("2027-01-04T16:45:00+01:00", "2027-01-04"),
+    ("2027-03-24T13:24:59+01:00", "2027-03-23"),
+    ("2027-03-24T13:25:00+01:00", "2027-03-24"),
+    ("2027-03-29T18:00:00+02:00", "2027-03-24"),
+    ("2027-12-24T18:00:00+01:00", "2027-12-23"),
+    ("2027-12-31T18:00:00+01:00", "2027-12-30"),
+])
+def test_verified_2027_oslo_sessions(moment, expected):
+    assert last_ose_trading_day(dt.datetime.fromisoformat(moment)).isoformat() == expected
+
+
+def test_2027_weekday_closures_match_euronext_oslo():
+    from market_health import is_ose_trading_day
+
+    start = dt.date(2027, 1, 1)
+    days = (start + dt.timedelta(days=i) for i in range(365))
+    assert {day.isoformat() for day in days if day.weekday() < 5 and not is_ose_trading_day(day)} == {
+        "2027-01-01", "2027-03-25", "2027-03-26", "2027-03-29",
+        "2027-05-06", "2027-05-17", "2027-12-24", "2027-12-31",
+    }
