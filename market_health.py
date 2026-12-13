@@ -1,9 +1,11 @@
 """Shared fail-closed session contract, vendored unchanged in the dashboard.
 
-Calendar sources verified 2026-09-09:
+Calendar sources verified through 2027 (2027 review: 2026-12-13):
 https://www.euronext.com/en/trading/trading-hours-holidays
 https://www.euronext.com/sites/default/files/2026-07/appendix%20to%20Euronext%20Instructions%204-01%204-03%20Trading%20Manuals_0.xlsx
 https://www.euronext.com/en/media/14571/download (2026 Easter half day)
+https://www.euronext.com/en/media/16439/download (2027 Oslo closures)
+https://www.euronext.com/en/media/16430/download (24 March 2027 Oslo half day)
 Cash trading-at-last ends 16:30 Oslo (13:10 Easter Wednesday). The additional
 15-minute feed buffer is our conservative policy, not exchange trading hours.
 """
@@ -15,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 SCHEMA = "oslo_screener.health.v1"
 OSLO_TZ = ZoneInfo("Europe/Oslo")
-CALENDAR_VERIFIED_THROUGH = 2026
+CALENDAR_VERIFIED_THROUGH = 2027
 SIGNALS = {"BUY", "SELL", "BUY-watch", "SELL-watch"}
 REQUIRED_NUMBERS = ("close", "rsi14", "rsi_dir", "macd_hist", "sma50", "adx14", "rsi6",
                     "pct_above_sma50", "stop_loss_pct", "position_pct", "primary_count")
