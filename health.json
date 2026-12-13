@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "467b72852eb040afbc1b0f4a2823accd",
-  "generated_at": "2026-12-13T12:20:48Z",
-  "evaluated_at": "2026-12-13T12:21:44.272957+00:00",
+  "snapshot_id": "fd284db961a6417ea83dcbc9a2b82977",
+  "generated_at": "2026-12-13T13:13:00Z",
+  "evaluated_at": "2026-12-13T13:13:57.055990+00:00",
   "market_data_as_of": "2026-12-11",
   "expected_session": "2026-12-11",
   "valid_until": "2026-12-14T16:45:00+01:00",
@@ -12,14 +12,14 @@
     "news_coverage_incomplete"
   ],
   "coverage": {
-    "universe_count": 292,
-    "received_count": 292,
+    "universe_count": 289,
+    "received_count": 289,
     "current": 256,
     "stale": 0,
     "missing": 0,
-    "invalid": 36,
-    "current_ratio": 0.8767123287671232,
-    "min_current_ratio": 0.003424657534246575,
+    "invalid": 33,
+    "current_ratio": 0.8858131487889274,
+    "min_current_ratio": 0.0034602076124567475,
     "actionable_count": 256
   },
   "eligible_tickers": [
@@ -282,7 +282,7 @@
   ],
   "excluded": [
     {
-      "ticker": "2020.OL",
+      "ticker": "AHTS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-17,2026-04-29"
@@ -298,12 +298,6 @@
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10"
-    },
-    {
-      "ticker": "BRUT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-10,2026-12-11"
     },
     {
       "ticker": "BWLPG.OL",
@@ -390,12 +384,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-16,2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20"
     },
     {
-      "ticker": "HYPRO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-09,2026-12-10,2026-12-11"
-    },
-    {
       "ticker": "IWS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -432,10 +420,10 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28"
     },
     {
-      "ticker": "NORSE.OL",
-      "market_data_as_of": null,
+      "ticker": "NGS.OL",
+      "market_data_as_of": "2026-12-11",
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11"
+      "reason": "insufficient_indicator_warmup"
     },
     {
       "ticker": "OCEAN.OL",
@@ -474,12 +462,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29"
     },
     {
-      "ticker": "RIVER.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-02,2026-12-03,2026-12-04,2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11"
-    },
-    {
       "ticker": "SNI.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -499,7 +481,7 @@
     }
   ],
   "observation_dates": {
-    "2026-12-11": 261
+    "2026-12-11": 262
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
@@ -517,12 +499,12 @@
     },
     "Google News": {
       "attempted": 47,
-      "failed": 2,
-      "stocks_with_items": 11
+      "failed": 0,
+      "stocks_with_items": 12
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-13T12:21:44.272957+00:00",
+  "dashboard_generated_at": "2026-12-13T13:13:57.055990+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 5,
