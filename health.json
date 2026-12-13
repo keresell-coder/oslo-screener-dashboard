@@ -2,7 +2,7 @@
   "schema": "oslo_screener.health.v1",
   "snapshot_id": "698a42f9ab4245a294ed5d83e9d9b88f",
   "generated_at": "2026-12-12T08:12:50Z",
-  "evaluated_at": "2026-12-12T08:53:26.482627+00:00",
+  "evaluated_at": "2026-12-13T10:04:41.128671+00:00",
   "market_data_as_of": "2026-12-10",
   "expected_session": "2026-12-11",
   "valid_until": "2026-12-14T16:45:00+01:00",
@@ -1225,7 +1225,7 @@
     "2026-11-04": 1,
     "2026-12-08": 1
   },
-  "calendar_verified_through": 2026,
+  "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "market_status": "blocked",
   "news_coverage": {
@@ -1246,7 +1246,7 @@
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-12T08:53:26.482627+00:00",
+  "dashboard_generated_at": "2026-12-13T10:04:41.128671+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 0,
