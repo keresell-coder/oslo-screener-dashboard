@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "2e8a5a61e4a446bd99ce8e73bb87e2f0",
-  "generated_at": "2026-12-16T10:24:16Z",
-  "evaluated_at": "2026-12-16T10:25:19.498339+00:00",
+  "snapshot_id": "0631f6fcaf0b43cfbdb9b634ad7bf0e3",
+  "generated_at": "2026-12-16T14:53:52Z",
+  "evaluated_at": "2026-12-16T14:54:53.227550+00:00",
   "market_data_as_of": "2026-12-15",
   "expected_session": "2026-12-15",
   "valid_until": "2026-12-16T16:45:00+01:00",
@@ -318,9 +318,9 @@
     },
     {
       "ticker": "CDLR.OL",
-      "market_data_as_of": "2026-12-15",
+      "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "insufficient_indicator_warmup"
+      "reason": "error: HistoryUnavailable: no_completed_session_bars"
     },
     {
       "ticker": "CMBTO.OL",
@@ -486,7 +486,7 @@
     }
   ],
   "observation_dates": {
-    "2026-12-15": 261
+    "2026-12-15": 260
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
@@ -504,12 +504,12 @@
     },
     "Google News": {
       "attempted": 51,
-      "failed": 2,
-      "stocks_with_items": 13
+      "failed": 3,
+      "stocks_with_items": 12
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-16T10:25:19.498339+00:00",
+  "dashboard_generated_at": "2026-12-16T14:54:53.227550+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 3,
