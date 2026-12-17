@@ -237,18 +237,18 @@
       <div>
         <h1>Oslo Screener Dashboard</h1>
         <div class="header-meta">
-            Screener data: 15 December 2026<br>
-          Source generated: 16 Dec 2026 14:53 UTC<br>
-          Generated: 16 Dec 2026 23:28 UTC
-          &nbsp;·&nbsp; Source: GitHub Pages (blocked; completed session 2026-12-16; current observations 0/289)
+            Screener data: 16 December 2026<br>
+          Source generated: 17 Dec 2026 01:12 UTC<br>
+          Generated: 17 Dec 2026 01:14 UTC
+          &nbsp;·&nbsp; Source: GitHub Pages (degraded; completed session 2026-12-16; current observations 225/289)
         </div>
       </div>
       <div class="summary-bar">
-        <span class="chip chip-buy">BUY 0</span>
-        <span class="chip chip-sell">SELL 0</span>
-        <span class="chip chip-wbuy">BUY-watch 0</span>
-        <span class="chip chip-wsell">SELL-watch 0</span>
-        <span class="chip chip-total">0 screened</span>
+        <span class="chip chip-buy">BUY 7</span>
+        <span class="chip chip-sell">SELL 5</span>
+        <span class="chip chip-wbuy">BUY-watch 20</span>
+        <span class="chip chip-wsell">SELL-watch 20</span>
+        <span class="chip chip-total">225 screened</span>
       </div>
     </div>
   </div>
@@ -256,11 +256,11 @@
 
 <main class="container">
   <div id="trust-banner" role="status" class="source-status-section">
-    <strong>BLOCKED</strong> · expected completed session 2026-12-16.
-    Current observations 0/289;
-    excluded 289.
-    Signals withheld: current_coverage_below_minimum, snapshot_session_is_not_current.
+    <strong>DEGRADED</strong> · expected completed session 2026-12-16.
+    Current observations 225/289;
+    excluded 64.
     
+    News coverage incomplete; check issuer announcements before any decision.
     <p>Checking observation freshness for this visit… <a href="health.json">Source health</a></p>
   </div>
   <noscript><p>Enable JavaScript to verify source health before displaying technical candidates.</p></noscript>
@@ -275,24 +275,1064 @@
   
 
   <!-- BUY SIGNALS -->
-  <details class="section-buy" >
+  <details class="section-buy" open>
     <summary>
       Rebound setups — review (legacy BUY)
-      <span class="section-count">0 stocks</span>
+      <span class="section-count">7 stocks</span>
     </summary>
     
-    <div class="empty-state">Signals withheld because source data is blocked.</div>
+    <div class="stock-list"><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">EQVA</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/EQVA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=EQVA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>1.82 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">24.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">46.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">13.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0229</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-23.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 100,156; NOK 100k / 500k orders = 99.84% / 499.22% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=EQVA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=EQVA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/EQVA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=EQVA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">5PG</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/5PG.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=5PG"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>0.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">27.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">41.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">30.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0142</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-34.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">3/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 148,533; NOK 100k / 500k orders = 67.33% / 336.63% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=5PG.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=5PG" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/5PG" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=5PG" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">DELIA</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/DELIA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=DELIA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>15.10 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">28.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">34.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">46.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.2003</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-14.0%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 863,597; NOK 100k / 500k orders = 11.58% / 57.90% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=DELIA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=DELIA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/DELIA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=DELIA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AKER</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/AKER.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AKER"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>957.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">31.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">33.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">44.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-6.1860</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-13.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 94,870,468; NOK 100k / 500k orders = 0.11% / 0.53% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUhKbU4yRnk1aU9mNXpYaE1YMDE5UHlOQjM0MjNYdVhJYzdpeGUtV09XUXJpY1lxNUpobFhJUjFiRW5KSWYwcTVuNlhBaTZNdl9MX0RtczZiY3BIQmZ4b3ZGVkx1TC1fbjhBZ3JEMXJWMUw4TTVTblgxWHYtd3lNSEI5WFpya0F4NWU1QzdmN0xZbUhsUGhDaERRZw?oc=5" target="_blank" rel="noopener">Aker shares slide after Nscale pauses $45bn Anthropic data centre project - Yahoo Finance</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AKER.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AKER" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AKER" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AKER" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">CYVIZ</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/CYVIZ.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=CYVIZ"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>12.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">31.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">43.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">6.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.2317</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-34.4%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">3/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 10/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 188,463; NOK 100k / 500k orders = 53.06% / 265.30% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>9.2%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CYVIZ.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=CYVIZ" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/CYVIZ" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=CYVIZ" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">HERMA</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/HERMA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=HERMA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>13.85 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">32.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">81.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">48.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0160</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-4.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 8/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 17,455; NOK 100k / 500k orders = 572.90% / 2864.51% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>2.1%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=HERMA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=HERMA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/HERMA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=HERMA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">NYKD</span>
+    <span class="signal-badge badge-buy">
+      Rebound setup — review
+    </span>
+    <a href="https://finance.yahoo.com/quote/NYKD.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=NYKD"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>2.62 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">34.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">18.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">56.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0058</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-10.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Up-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,855,953; NOK 100k / 500k orders = 3.50% / 17.51% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.4%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiwwJBVV95cUxNa0NHOHlDbjJYSmFqdDIzZVNReUFtbjNYSW9GcEY4NHZpY2dfeFVIU0tiekpBMklkRlNodVZ0U1l2Qm13RFJUM3hzUjNSOXBRN0NOenphRVBmZ3VQcmlLV21EeVA3VlNoSTlpc0dZWEl1SlpjX3hyWlU5VW9jTFNCRURXWFFjZm8xMUh5V1pEWjctdWdsQWNhcEVSTldtbWI2dFpZT1pMX2I1Y3gxemhVRW9vbWZOT0xFUTFxb21jRzNMRTB0VEVrMkhBMXhJb053dFlfNXdneTVxck53cmVrc2k5WFRmNVVkcFh2bWI0V2tnblUtRUFBalNEbnQ0djVpUkZqYnNIUm5tWVVYRTlBeFAtei13Q2VIU1ZCQ0M3VUFiVVdscmxsZ0F1SVJ0SGFBalFUNE9GQkZXNlR0UEZJV1Nxbw?oc=5" target="_blank" rel="noopener">NYKD: Nykode Therapeutics Establishes Scientific Advisory Board to Advance Development Strategy for Abipapogene Suvaplasmid (Abi-Suva) - Finansavisen</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NYKD.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=NYKD" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/NYKD" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=NYKD" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div></div>
     
   </details>
 
   <!-- SELL SIGNALS -->
-  <details class="section-sell" >
+  <details class="section-sell" open>
     <summary>
       Reduction/exit review — not short (legacy SELL)
-      <span class="section-count">0 stocks</span>
+      <span class="section-count">5 stocks</span>
     </summary>
     
-    <div class="empty-state">Signals withheld because source data is blocked.</div>
+    <div class="stock-list"><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">SKAND</span>
+    <span class="signal-badge badge-sell">
+      Reduction/exit review setup — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/SKAND.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=SKAND"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>2.17 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">22.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">87.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0310</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+22.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Down-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 1/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 44,435; NOK 100k / 500k orders = 225.05% / 1125.23% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>7.1%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SKAND.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=SKAND" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/SKAND" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=SKAND" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">NKR</span>
+    <span class="signal-badge badge-sell">
+      Reduction/exit review setup — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/NKR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=NKR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>22.20 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">53.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">72.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.1073</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+18.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">3/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Down-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,837,907; NOK 100k / 500k orders = 2.61% / 13.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.5%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NKR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=NKR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/NKR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=NKR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">NAS</span>
+    <span class="signal-badge badge-sell">
+      Reduction/exit review setup — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/NAS.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=NAS"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>14.19 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">67.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">38.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">73.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0663</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+13.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Down-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 64,158,355; NOK 100k / 500k orders = 0.16% / 0.78% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>18.0%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1V0TW1zSThmM3lfaVd2eHliY2E4SW1WWDREaXp3alpVQkIyeGtOQ3pZZ294NzN4X0IyU3A1N25Nb09MUGRfM2ZNbmtDZktHVkRwTTZGWktCM0N4WTkyUWREYy01U09UbnZxWG9MWkVRRnBCSGthZ2hiWEtRbFU3WEVtWThBX2RlZW85eWFjc0tiUjR4dURHNUV5anZFdXJ2dnV1M0FtMmljczlyUWg1WG9R?oc=5" target="_blank" rel="noopener">Norway stocks lower at close of trade; Oslo OBX down 1.24% - Investing.com</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0hwSVZKY0lmSlZTVU1LRVljZE9LOGVhaGlkcTBrWFB6aDl1OUFfMG85LWVKSERHTDdkZXdJTzJibDcyOUhzQlZXcWM0ZU5xTk9NUVkwYnN3ZGxWNDNFRElFQ0YySVFyelU5bzdvTTREZ0xFZE84OHBieDR5dFBhMHltazZxYm8wVGNQOTV1bVFwTGl1Z1FKSE9xcG9EaU9qLVZSWWNVOUJlczV4YXlXX293?oc=5" target="_blank" rel="noopener">Norway stocks lower at close of trade; Oslo OBX down 3.00% - Investing.com</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>11 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NAS.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=NAS" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/NAS" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=NAS" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">NSKOG</span>
+    <span class="signal-badge badge-sell">
+      Reduction/exit review setup — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/NSKOG.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=NSKOG"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>42.10 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">71.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">30.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">81.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.6679</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+9.4%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Down-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,497,960; NOK 100k / 500k orders = 1.82% / 9.09% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.2%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NSKOG.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=NSKOG" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/NSKOG" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=NSKOG" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AFG</span>
+    <span class="signal-badge badge-sell">
+      Reduction/exit review setup — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/AFG.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AFG"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>219.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">78.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">38.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">84.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.7489</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+10.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Down-close met; SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,517,314; NOK 100k / 500k orders = 0.80% / 3.99% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AFG.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AFG" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AFG" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AFG" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div></div>
     
   </details>
 
@@ -301,7 +1341,7 @@
     <summary>
       Rebound watch (legacy BUY-watch)
       <span class="section-count">
-        0 stocks
+        20 stocks
         — oversold, reversal not yet confirmed
       </span>
     </summary>
@@ -311,7 +1351,1831 @@
       SMA50/MACD support changes the confirmation count, not that rule.
     </p>
     
-    <div class="empty-state">Candidates withheld because source data is blocked.</div>
+    <div class="stock-list"><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GIGA</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/GIGA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=GIGA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>2.30 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">20.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">47.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">19.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0339</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-45.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 127,025; NOK 100k / 500k orders = 78.72% / 393.62% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.0%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GIGA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=GIGA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/GIGA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=GIGA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">KLDVK</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/KLDVK.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=KLDVK"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>1.10 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">23.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">32.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">5.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0195</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-60.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 4/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 16,013; NOK 100k / 500k orders = 624.51% / 3122.54% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSGFaNmtCQ3N0Q0JBZUprb21EU3oySHlVWkg1UXF3S200bzhRMXQ4NkpPbktRNE9UOG1jSUlhS1MxNGhCMFRsb1BMdl92SFBMOXZROFoyOEhkMlVCWFBYVUgweDJFUGFPSlpxVmZPWWJCbzNSeDhFMDV3TzBYemdSYXUxUC02VXc5Uk15Ykg3dUhaZW5naVpFT1RaaFRqMGJWNWZORTlJNUs4V2FQTTVHeEVxdk1za0dhOHgyb3BxQUk4dEFzbEZ3bjd3bGNhTVVYTjdUb3FqN29aaUFsS3loSTVFUzJjVTQ1UkoxLQ?oc=5" target="_blank" rel="noopener">KALDVIK AS – KEY INFORMATION REGARDING POTENTIAL SUBSEQUENT OFFERING - Finansavisen</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>16 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=KLDVK.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=KLDVK" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/KLDVK" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=KLDVK" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">LOKO</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/LOKO.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=LOKO"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>0.35 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">23.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">14.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">25.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0044</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-33.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,697,963; NOK 100k / 500k orders = 5.89% / 29.45% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.75%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=LOKO.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=LOKO" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/LOKO" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=LOKO" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AIX</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/AIX.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AIX"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>2.60 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">23.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">64.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">3.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0526</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-16.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 18/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 547; NOK 100k / 500k orders = 18281.54% / 91407.68% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AIX.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AIX" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AIX" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AIX" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AKRBP</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/AKRBP.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AKRBP"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>288.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">27.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">30.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">44.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-1.6907</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-14.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 348,610,960; NOK 100k / 500k orders = 0.03% / 0.14% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AKRBP.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AKRBP" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AKRBP" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AKRBP" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GENO</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/GENO.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=GENO"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>13.26 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">28.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">40.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">29.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.1410</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-22.7%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,120,039; NOK 100k / 500k orders = 3.21% / 16.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGhsWEdzaXVfMTlXcTFTZkpUdW1CNm9MUTZUeHQ2THFwOVNFRjhRSFlBU1U2SFk0MDhzM3Rsby1nM1JteUx0dVNIT3ota1Z0UkpIUWJpc2hNejVIVzRsUkJraWVwSXRXck1yNkxuUTN0QzdmcU5adENxTzBFR2xreEtZLWc5Tzc5aVBGWGJ0TGhNcGJZUXlyOXBWNVZHNzF3TEhRcGN5aG9GZmNhSm95VDVUNUE?oc=5" target="_blank" rel="noopener">GENOVIS AB RESOLVES TO REPURCHASE ITS OWN SHARES - TradingView</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GENO.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=GENO" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/GENO" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=GENO" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">MPCC</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/MPCC.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=MPCC"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>21.65 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">28.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">32.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">47.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0419</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-13.4%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 41,494,825; NOK 100k / 500k orders = 0.24% / 1.20% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxORzlPU0JRWHBmcXFzdWh6MkxOeHR3aXVkNDBrck56NDJNWlNmeWI3b0lOQjFERWk2UXpxcGhZSUc5bVZsMmVsbWxaRGlOam81czQzT2tmclN2bXVDOWhYNWtITWhraVhfWWRYbWRvSHV3NER4bDFndVllQnVvbDZtZVhMajBGWTNCZ1YwQTBzTkFNUUhmWWZEUzd5Z01raUtjazNsM2VxLVQ?oc=5" target="_blank" rel="noopener">MPCC: Ex-dividend USD 0.04 today (Q3 2026) - TradingView</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MPCC.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=MPCC" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/MPCC" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=MPCC" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">VAR</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/VAR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=VAR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>41.80 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">29.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">37.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">56.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0496</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-15.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 281,056,437; NOK 100k / 500k orders = 0.04% / 0.18% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>10.4%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=VAR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=VAR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/VAR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=VAR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">BAKKA</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/BAKKA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=BAKKA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>393.60 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">29.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">23.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">16.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-1.8717</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-9.0%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 59,044,583; NOK 100k / 500k orders = 0.17% / 0.85% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.7%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BAKKA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=BAKKA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/BAKKA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=BAKKA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">BNOR</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/BNOR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=BNOR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>483.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">30.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">35.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">36.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.2798</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-12.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 28,605,294; NOK 100k / 500k orders = 0.35% / 1.75% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>13.5%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BNOR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=BNOR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/BNOR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=BNOR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">STRO</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/STRO.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=STRO"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>9.18 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">30.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">32.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">30.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.1756</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-12.7%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 430,700; NOK 100k / 500k orders = 23.22% / 116.09% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1OdmJUSmVhYkJtUzJzSXRYaEpkMUtoaW54NWxFc21EY2U0OFR0NmZ4Q24xYmE1YUszektyVFpCT0E4enFBUXdER3RUTmxNN0R1UjB6dkVwWnZ4VWxRRS1iOHJQRDhKTjFoVlE?oc=5" target="_blank" rel="noopener">StrongPoint ASA: Key Information related to the Repair Offering - NTB Kommunikasjon</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVpBQ1FnYWJVRDdiSWRvbG5ScEVSMjBUU0ExVnphLTVCLVUwMlVXdV9NTHdmZHdtSlgzbmcxWUp5WnFiRWpNYTMyM0xsZ1V2SjdzdVU1U3hrV3dGdmRQaGtWNlFnQkQ3VUJJSzBxV2VoYnVNSVNIclhmSWt3bnBuU0FwS2ZfX3lKQ1JCWkxPTkZuXzR6Z0E2bmRBTFRjY3NuVFdGTy1tVWI5cFNkbk9vcXc4UjRTYlVTa2I2SV9hS3kxSWx5N0NiQzktVUhFV0F0YnJYTTRGcm95OUpzdnI0?oc=5" target="_blank" rel="noopener">StrongPoint ASA - Successfully completed Private Placement - Finansavisen</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVRhcmdFN1lHMzJydTh5RXp0QnJMeFhoRjktX25GOGdkNE9ka2c4VVhtUXc2R1RvZVFMT3N6Ni1GTmRrdWtkWWxIMy0zSm04YnA5c01sNzB4Q01SRC1NVS1WRDVZQndFSWR0R0tNUVNucUQtRC1SR3ZQcjdYZVhlTjBCbHZQQTJUSXBGYXpMYm9lSjAwWXlfc3N0NmJXLXppd0IyckNfb0ZFWnR2Y2Nlb0w5bERhRDZjVHdyYmZ0am0wR3pNSl9JcGkwVU85aTJIUnc?oc=5" target="_blank" rel="noopener">StrongPoint ASA – Contemplated Private Placement - Finansavisen</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFA5ZmNwXzgyY1NjVEUwbFhDaExsTWNOU3NJSHdnYUl6M3lreC0zVnlCNm9INnpSYlFMNlhrdGRfR1NEaTVqVmlpRnhaLW8tZFRwOFh0Y04yU2N3M3JwUTU1eGZIRDVoNG9hQVE?oc=5" target="_blank" rel="noopener">StrongPoint to deliver an AutoStore facility worth approximately NOK 23 million for UK retailer - NTB Kommunikasjon</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkE1RnFXUkl4R2xqWkwyN3RUcnFnWEc3Q1RSWmpzTEJwR1E3NDRsdkpEX1dKY0lXR3NtN0Q0cllIcGVOVWFTZjRvSzlSNkZOaU9RTERuRnNrdExPakd2N2ppekI0VGtTOXExbmZYeDc4Y1pWTUk1S3M3SDNrb2tOendoYnFWUQ?oc=5" target="_blank" rel="noopener">StrongPoint: First tranche of investment in the StrongPoint CashGuard Connect project closed - NTB Kommunikasjon</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>11 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=STRO.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=STRO" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/STRO" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=STRO" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">EQNR</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/EQNR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=EQNR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>359.10 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">32.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">24.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">44.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-2.5822</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-10.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 944,920,836; NOK 100k / 500k orders = 0.01% / 0.05% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>17.6%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=EQNR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=EQNR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/EQNR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=EQNR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">HBC</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/HBC.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=HBC"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>0.90 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">32.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">25.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">11.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0033</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-20.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 1/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 85,582; NOK 100k / 500k orders = 116.85% / 584.24% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=HBC.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=HBC" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/HBC" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=HBC" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">DNB</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/DNB.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=DNB"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>307.70 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">33.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">20.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">40.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-2.3632</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-3.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 506,725,085; NOK 100k / 500k orders = 0.02% / 0.10% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.2%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWTFMNGhRZm81TElYbE43ZlJTYlZuZURIdjJVMDZER0M4OVRtMUVWQVlzNm5IVmtTNU9mRkRLam1ZNlVkWF91VEJOZVZMRHhQc1FXckpnbUp6MHFEcDFYeVpkcHVlYWlPUHdSeVRJZ3BFYUxFeHdQX1pSNmpQMU9pLXVoekM3TFhzdV9VTG5TM3RFTGZwOHh4R3QybndYNjA2NEhjUDBXVkNUQU1RcDhMcEVVNWFjcllJOHJEdzlBTXNJTjJsaFlnNDJQWjNVbWtXLXdONVQ1YWQ?oc=5" target="_blank" rel="noopener">Klaveness Combination Carriers ASA - Private Placement successfully completed - TradingView</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>15 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPLXdRTUlneUQxX1JoTGhYZGkyYzEyMl91V1Z2ZEtCMjBwMm1YNlc5SU8tMlhFTG1qSFpzYld2ZjByZmFMbFpkcW1uaXphQmtiQmRMbjZHWmE5V3ZnWXB4MW5UNTc1MEowWTZRVThwYWp3YnBDUEluOFVLWURncE1xV0dINTUybExsUUdFNHRZc1VoMFVZZE5oMHRrdmh1VFJfRTVYTkJzM0tFcTdOYTY3R01RdlZYNjFuQWxaLVNqZHc4WmxVV01QSUxZNGVkSTRrVDVSMV8yYnl6SkhoSzFFOW9YdWN1bGJOMC1UQ05TVWlIU0J0SEo0N21aYUZ3WHkt?oc=5" target="_blank" rel="noopener">DNB Bank Commits $25,000 as Dream Builder Sponsor for Deuel Community Playground Project - mykxlg.com</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>09 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=DNB.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=DNB" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/DNB" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=DNB" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">PEN</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/PEN.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=PEN"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>26.35 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">33.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">20.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">47.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.1452</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-11.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 11,368,033; NOK 100k / 500k orders = 0.88% / 4.40% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>10.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=PEN.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=PEN" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/PEN" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=PEN" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">SALM</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/SALM.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=SALM"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>532.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">33.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">17.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">23.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-4.8702</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-7.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 158,105,532; NOK 100k / 500k orders = 0.06% / 0.32% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>2.0%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmNVbldmYnZvWUl6SDNwM3o4ZG1QcVBTSF9nSkhGR0VIa084eUN0WjZpZXJaNGRCbzYwUHc2YW9Rc2NkaDQyTXV5cmVNcFUxRC1xbk0xUGVIMHVqdDlzM0o1OTN2QktCS0tjNjFYVUZabVFWR2ZEX0l1SlZ1M29EeEQ1ZVVtTDJPZmt4b1JjQnkyaHY2WFVvcjBaUlJMMnQ5Q2pqM29vdVp0c0p5d3FVcg?oc=5" target="_blank" rel="noopener">Norway shares lower at close of trade; Oslo OBX down 0.20% - Investing.com India</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>08 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0h5Z3o1Sno4N2p6cnhnakJhNWJIMjdMeFRhbVpSelBPeXdEUWkySUlHMUhmUDFsc3EzNC1BY2NESlMtekRiQ3dNNmhfV193MTBBUFBOVy1ZbUxhaWluTUdxYk1KLUtaQmFqTVVHYmliVUJuR2RDVW5pXzBwNHo3VWhrNU53dFlkOF9JOWdFUDZEMkxkM0ZlNHZMeXMzT3Z1a1NLY0FieUlUTGFsYUh2ZXBn?oc=5" target="_blank" rel="noopener">Norway stocks lower at close of trade; Oslo OBX down 0.20% - Investing.com</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>08 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SALM.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=SALM" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/SALM" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=SALM" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">CAVEN</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/CAVEN.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=CAVEN"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>3.52 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">34.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">18.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">36.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0261</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-23.3%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 74,194; NOK 100k / 500k orders = 134.78% / 673.91% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.4%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CAVEN.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=CAVEN" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/CAVEN" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=CAVEN" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">HDLY</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/HDLY.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=HDLY"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>10.45 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">34.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">43.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">26.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.3370</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-31.5%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 51,935; NOK 100k / 500k orders = 192.55% / 962.74% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>8.3%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=HDLY.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=HDLY" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/HDLY" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=HDLY" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GSF</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/GSF.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=GSF"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>20.42 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">34.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">30.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">37.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0592</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-8.7%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,543,386; NOK 100k / 500k orders = 1.80% / 9.02% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.3%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GSF.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=GSF" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/GSF" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=GSF" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">IOX</span>
+    <span class="signal-badge badge-buy-watch">
+      Rebound watch
+    </span>
+    <a href="https://finance.yahoo.com/quote/IOX.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=IOX"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>1.52 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">34.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">26.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">45.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0002</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">-27.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &lt;=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 116,000; NOK 100k / 500k orders = 86.21% / 431.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.3%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IOX.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=IOX" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/IOX" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=IOX" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div></div>
     
   </details>
 
@@ -320,7 +3184,7 @@
     <summary>
       Reduction/exit watch — not short (legacy SELL-watch)
       <span class="section-count">
-        0 stocks
+        20 stocks
         — overbought, reversal not yet confirmed
       </span>
     </summary>
@@ -330,7 +3194,1797 @@
       SMA50/MACD support changes the confirmation count, not that rule.
     </p>
     
-    <div class="empty-state">Candidates withheld because source data is blocked.</div>
+    <div class="stock-list"><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ARR</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/ARR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=ARR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>5.76 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">29.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">78.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.1010</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+11.5%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,688,266; NOK 100k / 500k orders = 5.92% / 29.62% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.0%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDBnTHZoQzEybVBsNnZva0FvcHQ2Zm5WZVdyRUc4NE5qSzI3dnpQSjZpZEVCY0JkSHlQaUtqU0xKZUJhTWVmSkx3cllaWjBRRW5pbE1WdGdOQzZaWkllcDVOdnFkR0hNeFA4UXBDb191TWNZSEhtZWxnRzRReUdnWmlYMDlNSHhNZHQyeUxQUEhxb2V2bFA1a3ZiOEhHai1vbF9vMzJFaVdWY0xJT0NxU25mTmd1dVY1cldFUmdadmVlVHc?oc=5" target="_blank" rel="noopener">Borr Drilling releases investor presentation ahead of Pareto Securities conference - scanx.trade</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>16 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ARR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=ARR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/ARR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=ARR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">VVL</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/VVL.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=VVL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>446.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">13.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">99.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">1.0361</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+3.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Ineligible under daily-trading requirement: vendor reports 3/60 zero-volume sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 22,807; NOK 100k / 500k orders = 438.46% / 2192.31% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=VVL.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=VVL" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/VVL" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=VVL" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">SMOP</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/SMOP.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=SMOP"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>63.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">20.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">80.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.3220</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+16.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 18,420,758; NOK 100k / 500k orders = 0.54% / 2.71% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SMOP.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=SMOP" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/SMOP" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=SMOP" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GOD</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/GOD.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=GOD"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>16.30 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">23.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">70.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.1072</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+9.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,764,736; NOK 100k / 500k orders = 5.67% / 28.33% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOD.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=GOD" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/GOD" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=GOD" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ORK</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/ORK.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=ORK"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>110.20 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">65.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">39.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">64.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">-0.0764</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+7.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">2/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 178,073,810; NOK 100k / 500k orders = 0.06% / 0.28% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>2.1%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ORK.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=ORK" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/ORK" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=ORK" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">XPLRA</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/XPLRA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=XPLRA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>27.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">27.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">80.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.3473</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+16.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,343,141; NOK 100k / 500k orders = 4.27% / 21.34% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>13.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=XPLRA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=XPLRA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/XPLRA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=XPLRA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">IDEX</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/IDEX.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=IDEX"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>13.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">32.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">34.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0106</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+45.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,750,487; NOK 100k / 500k orders = 2.11% / 10.53% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.9%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPWEVqOVhSckxjbmFwRzNyb3hQcjhSSnJrR001Q1Bta2JNaWFlOEdfeGY4RUVuREFQZV96cW5zUXVQR01tRWFadkxqbU44WHQyU01GSnFiLVN3RXpTeFNrZTM5aWdPODZ3SUNiM2IwVk0zNmZOMVRDRTc2ZHc0RjdzVzJhYjhXYlM5aktLRE9haE4wb2NPTFh3VDNCUDQ0MklZTEZVRlRn?oc=5" target="_blank" rel="noopener">Why is Idex Biometrics stock sliding today? By Investing.com - Investing.com India</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>08 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaFlFZmJQZHVRd0g1LXFsZDF3SHNDVWxxZW50OHY4NXRPVmJkM2ZLWXBicWtUd3JwS0dxVkRZSV9ZT1c5NGxid0R4RHNlQzRpNTZtcTBvN0U3WWt0dEVSZDlVM2pDSUxONEgwRlQ2dXZzdkRjeklQaTdEVFZxcHhQa2oyOWhicVhMTnJuZjdmMUYtaHZQSTh2YXdQQ2wxcFJhWk5oMFdQUGtqaDVTZThzZ19fTVRIY3plSUFmLUhBZEFQX21ucTZMZmJPbmNieGYxX01ILQ?oc=5" target="_blank" rel="noopener">IDEX Biometrics ASA Raises NOK 82 Million in Oversubscribed Private Placement and Retail Offering - kalkine.co.uk</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>07 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IDEX.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=IDEX" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/IDEX" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=IDEX" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AUTO</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/AUTO.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AUTO"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>17.50 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">18.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">69.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0941</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+13.0%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 66,462,478; NOK 100k / 500k orders = 0.15% / 0.75% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.8%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFluYjI4NkxFdWJmelN6UnRVQzhNS25tazRIM3hfc1h5QnhIbHBhbF9ORWZJMWJhVi1saXk4Tld1NV9RT3c2c1h1elNBYUVlYUtjT2o4TUxVR2NhdHhYaUctUFVuWGRvUDE0aGJ3RnRDbGt5b2wwaXM1S2lZNC1tbjZfYi1PNjk2RkJKT1UzYnpJV1kyMTJzOFcwb2FjWGVRMnpLSUNvMHFidVpy?oc=5" target="_blank" rel="noopener">Solstad Offshore Completes 200,000-Share Buy-Back Program - TipRanks</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>14 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2tqdGNNN19Ecmd1ZjV4SnZWcldEeDYwNUtzOXRXOXNsWEJiUE5NOU5FTzctTkNIRHR6cFVfeUtfOTBzYlkyaU84MzJaVFRNdWNjWlo0Tll0YVlsY2wtNTNKUTcySXFFS2J6UFJsakFacFNvZzdfeHNjRmN5bFNiU1RQT1VlMmxSVDBWZVRCaUsyN0d0NnU2aGluRGJWc0Vt?oc=5" target="_blank" rel="noopener">Saga Pure’s Share Buyback Offer Ends 10 December - TipRanks</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOcl9PbHJ2UVZRa1I2REt2OF9XcWF6NU1LbFJ4MWpCQXNBc09MZm96OV82Y2U3dHFwZV9kanRLYUJndFhtTERpZjJYM1NZUGZSeHdTMWZCWXVNV1AtTW9DVWJsejk2UE93aGJyYW12eVc4Wk40aTJmZnhOaEwyMWVaZ19nemRUSm1ZdGdOY3c0V0UwaXBWTUc2alpMR3R2RnVRN3dyZFBBMVJwY3Qtd0E?oc=5" target="_blank" rel="noopener">BEWI-Related Party Sells 4,868 Shares at NOK 18.24 Average - TipRanks</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>07 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AUTO.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AUTO" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AUTO" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AUTO" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">INSTA</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/INSTA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=INSTA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>4.96 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">25.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">77.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0166</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+2.1%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 403,154; NOK 100k / 500k orders = 24.80% / 124.02% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>1.4%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=INSTA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=INSTA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/INSTA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=INSTA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">SATS</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/SATS.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=SATS"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>49.15 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">31.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">64.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0177</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+8.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 21,273,794; NOK 100k / 500k orders = 0.47% / 2.35% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>2.5%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZvY25WU0hhLWRRMUZsWmU1ZXZxcVZXMy1Ycml6RUNlTjJ0R2Y4YWRRTDlTejFJYkl4Ry1ORkRhY0pfQ1dreHZsV3NqVmJ3aFBFalNRN2Y5bW5taVN4cVlQSDZhY3lteTFjNjh1bVJON2xtWnhiWVVCb0dHbWhzUG5jMk1pNlN1RWh6V29SOE9feEgwam9NaW5hbDB1Z1k?oc=5" target="_blank" rel="noopener">SATS ASA: Status on share buyback - TradingView</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SATS.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=SATS" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/SATS" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=SATS" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AZT</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/AZT.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=AZT"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>25.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">66.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">36.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">88.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.2199</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+17.0%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,437,160; NOK 100k / 500k orders = 6.96% / 34.79% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AZT.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=AZT" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/AZT" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=AZT" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">PEXIP</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/PEXIP.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=PEXIP"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>81.60 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">67.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">16.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">78.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.5661</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+10.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 14,889,955; NOK 100k / 500k orders = 0.67% / 3.36% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.2%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=PEXIP.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=PEXIP" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/PEXIP" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=PEXIP" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">TECH</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/TECH.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=TECH"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>2.19 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">69.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">19.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">48.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0614</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+30.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-low">
+        LOW
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 694,808; NOK 100k / 500k orders = 14.39% / 71.96% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>12.5%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=TECH.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=TECH" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/TECH" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=TECH" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">INDCT</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/INDCT.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=INDCT"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>0.62 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">70.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">40.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">63.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.0235</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+23.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 65,475; NOK 100k / 500k orders = 152.73% / 763.65% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>6.2%</b>
+      <span class="sl-basis sl-basis-s/r">S/R</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=INDCT.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=INDCT" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/INDCT" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=INDCT" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ZAP</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/ZAP.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=ZAP"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>69.90 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">71.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">26.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">91.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.8724</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+17.2%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 29,660,092; NOK 100k / 500k orders = 0.34% / 1.69% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QSGpmclEydzFaT0NiUUp2VnU2Z1B4UTNyRjQwOEF1cFhEcFlQOHRIU1dCaFpCNlExTkFoc3lRY21FVzJNbTRDNVVZbw?oc=5" target="_blank" rel="noopener">Zaptec As Stock Price Forecast. Should You Buy ZAP.OL? - StockInvest.us</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>09 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ZAP.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=ZAP" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/ZAP" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=ZAP" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ATEA</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/ATEA.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=ATEA"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>182.40 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">72.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">27.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">75.5</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">1.2642</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+9.9%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,705,335; NOK 100k / 500k orders = 0.79% / 3.94% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ATEA.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=ATEA" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/ATEA" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=ATEA" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">HUNT</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/HUNT.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=HUNT"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>27.70 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">73.0</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">26.9</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">65.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.3538</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+44.0%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 96,232,224; NOK 100k / 500k orders = 0.10% / 0.52% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-new">
+          NEW
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oRzkzakMyNl9mVmRNUVVMT2JNck9uOFhQaW9PZ29Ybng5cWFiMkhwb1VkUlNPR185Z01qQ2lVXzNDOC1FZ0FBbGhSdEo?oc=5" target="_blank" rel="noopener">Hunter Group Asa Stock Price Forecast. Should You Buy HUNT.OL? - StockInvest.us</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>10 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=HUNT.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=HUNT" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/HUNT" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=HUNT" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GENT</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/GENT.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=GENT"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>47.00 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">73.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">26.1</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">83.6</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.6961</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+17.7%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 133,072; NOK 100k / 500k orders = 75.15% / 375.74% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GENT.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=GENT" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/GENT" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=GENT" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ENDUR</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/ENDUR.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=ENDUR"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>154.60 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">77.3</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">46.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">94.2</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.2410</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+15.6%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-high">
+        HIGH
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,595,192; NOK 100k / 500k orders = 0.79% / 3.97% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>5.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ENDUR.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=ENDUR" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/ENDUR" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=ENDUR" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div><div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">DFENS</span>
+    <span class="signal-badge badge-sell-watch">
+      Reduction/exit watch — not short
+    </span>
+    <a href="https://finance.yahoo.com/quote/DFENS.OL"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">YF ↗</a>
+    <a href="https://newsweb.oslobors.no/search?issuer=DFENS"
+       target="_blank" rel="noopener"
+       style="font-size:0.72rem;color:var(--text-dim);">OB ↗</a>
+    <span class="stock-price"><small>As of 2026-12-16 · </small>17.30 NOK</span>
+  </div>
+
+  <div class="indicators">
+    <div class="ind">
+      <span class="ind-label">RSI 14</span>
+      <span class="ind-value">81.8</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX 14</span>
+      <span class="ind-value">27.4</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MFI 14</span>
+      <span class="ind-value">93.7</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">MACD hist</span>
+      <span class="ind-value">0.4024</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">vs SMA50</span>
+      <span class="ind-value">+31.8%</span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">ADX band</span>
+      <span class="ind-value ind-risk-mod">
+        MODERATE
+      </span>
+    </div>
+    <div class="ind">
+      <span class="ind-label">Confirmations</span>
+      <span class="ind-value">1/3</span>
+    </div>
+  </div>
+
+  <p class="setup-gates">RSI &gt;=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates</p>
+  <p class="setup-gates suitability-evidence">KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 9,676,526; NOK 100k / 500k orders = 1.03% / 5.17% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.</p>
+  <div class="risk-row">
+    <span>Research reference distance (not an executable stop):
+      <b>3.0%</b>
+      <span class="sl-basis sl-basis-fixed percentage">Fixed percentage</span>
+    </span>
+  </div>
+
+  <div class="news-section">
+    <div class="news-label">News — last 14 days</div>
+
+    
+      
+      <div class="news-item">
+        <span class="news-age age-14d">
+          14d
+        </span>
+        <div class="news-body">
+          <div class="news-title">
+            <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUkJZM3JUUDFyaXpJdGhVQ0ZkTkg0dWJ1NFM3RldwcXNwSGFOSnp1S0sySkViYUMxcGlfNW1RWWJGamtFMmg0SkhxYkNaSm1JYnd6ZTlrdXFKLUZQZmsybGV5aXdHYS1GdU9sOU12YWhES1ByX0pJSkk2UWVpWEpBVnVCeDh6TnNxUWduN2FXREVDcWJuZzhSTDNRbmltenJFMUxCb3dDM1RKeDdiRG5yVFU0QUUzZzc4bnlUREZRN1owbFB1aXF5Ym42NFliWDRrZUlUMFZ6SmlVMHhMb2w0MkxB?oc=5" target="_blank" rel="noopener">Fjord Defence Group ASA - Launch of share buy-back programme - Finansavisen</a>
+          </div>
+          <div class="news-source">
+            Google News
+            
+              · <time>04 Dec 2026</time>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+
+    
+      
+        <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
+      
+        <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=DFENS.OL&amp;region=US&amp;lang=en-US</p>
+      
+    
+
+    <div class="news-manual-link">
+      Search manually:
+      <a href="https://newsweb.oslobors.no/search?issuer=DFENS" target="_blank" rel="noopener">Oslo Bors ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://e24.no/s/DFENS" target="_blank" rel="noopener">E24 ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.dn.no/sok?q=DFENS" target="_blank" rel="noopener">DN ↗</a>
+    </div>
+  </div>
+</div></div>
     
   </details>
 
@@ -343,7 +4997,7 @@
         ✕
       </span>
       <span>Screener (oslo-screener)</span>
-      <span class="source-detail">— blocked; completed session 2026-12-16; current observations 0/289</span>
+      <span class="source-detail">— degraded; completed session 2026-12-16; current observations 225/289</span>
     </div>
     
     <div class="source-row">
@@ -351,7 +5005,7 @@
         ✕
       </span>
       <span>Oslo Bors Newspoint</span>
-      <span class="source-detail">— not checked: no eligible signal rows</span>
+      <span class="source-detail">— 52/52 failed; 0 with dated items</span>
     </div>
     
     <div class="source-row">
@@ -359,15 +5013,15 @@
         ✕
       </span>
       <span>Yahoo Finance RSS</span>
-      <span class="source-detail">— not checked: no eligible signal rows</span>
+      <span class="source-detail">— 52/52 failed; 0 with dated items</span>
     </div>
     
     <div class="source-row">
-      <span class="dot-fail">
-        ✕
+      <span class="dot-ok">
+        ●
       </span>
       <span>Google News RSS</span>
-      <span class="source-detail">— not checked: no eligible signal rows</span>
+      <span class="source-detail">— 0/52 failed; 16 with dated items</span>
     </div>
     
     <div class="source-row">
@@ -398,7 +5052,7 @@
 
 </main>
 <script>
-const renderedSnapshot = "0631f6fcaf0b43cfbdb9b634ad7bf0e3";
+const renderedSnapshot = "3b6f821e089b47948582909037e5ce17";
 const banner = document.getElementById('trust-banner');
 const initialBanner = banner.innerHTML;
 async function verifyObservationHealth() {
