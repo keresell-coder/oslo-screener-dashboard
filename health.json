@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "3b6f821e089b47948582909037e5ce17",
-  "generated_at": "2026-12-17T01:12:47Z",
-  "evaluated_at": "2026-12-17T01:14:02.664834+00:00",
+  "snapshot_id": "be5cfbfb95824e84a58e74f59c2c4ce2",
+  "generated_at": "2026-12-17T03:41:09Z",
+  "evaluated_at": "2026-12-17T03:41:57.826607+00:00",
   "market_data_as_of": "2026-12-16",
   "expected_session": "2026-12-16",
   "valid_until": "2026-12-17T16:45:00+01:00",
@@ -83,7 +83,6 @@
     "NBX.OL",
     "NOM.OL",
     "LSG.OL",
-    "OTOVO.OL",
     "AFISH.OL",
     "HKY.OL",
     "SPOL.OL",
@@ -234,6 +233,7 @@
     "STST.OL",
     "RING.OL",
     "PHO.OL",
+    "BMA.OL",
     "BRG.OL",
     "SUBC.OL",
     "APR.OL",
@@ -285,12 +285,6 @@
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10"
-    },
-    {
-      "ticker": "BMA.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16"
     },
     {
       "ticker": "BSP.OL",
@@ -539,6 +533,12 @@
       "reason": "insufficient_indicator_warmup"
     },
     {
+      "ticker": "OTOVO.OL",
+      "market_data_as_of": null,
+      "data_status": "invalid",
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16"
+    },
+    {
       "ticker": "PLGC.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -654,12 +654,12 @@
     },
     "Google News": {
       "attempted": 52,
-      "failed": 0,
-      "stocks_with_items": 16
+      "failed": 1,
+      "stocks_with_items": 15
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-17T01:14:02.664834+00:00",
+  "dashboard_generated_at": "2026-12-17T03:41:57.826607+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 7,
