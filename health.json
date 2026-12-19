@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "ead3c28d65894f239eb85dfbc015511a",
-  "generated_at": "2026-12-18T23:14:19Z",
-  "evaluated_at": "2026-12-18T23:15:45.990576+00:00",
+  "snapshot_id": "63aa268d94c94f7e8de221f95acc76e1",
+  "generated_at": "2026-12-19T02:44:47Z",
+  "evaluated_at": "2026-12-19T02:45:54.931008+00:00",
   "market_data_as_of": "2026-12-18",
   "expected_session": "2026-12-18",
   "valid_until": "2026-12-21T16:45:00+01:00",
@@ -14,13 +14,13 @@
   "coverage": {
     "universe_count": 289,
     "received_count": 289,
-    "current": 214,
+    "current": 216,
     "stale": 0,
     "missing": 0,
-    "invalid": 75,
-    "current_ratio": 0.740484429065744,
+    "invalid": 73,
+    "current_ratio": 0.7474048442906575,
     "min_current_ratio": 0.0034602076124567475,
-    "actionable_count": 214
+    "actionable_count": 216
   },
   "eligible_tickers": [
     "INSTA.OL",
@@ -49,6 +49,7 @@
     "NKR.OL",
     "ARR.OL",
     "EAM.OL",
+    "STST.OL",
     "IDEX.OL",
     "SMOP.OL",
     "SNTIA.OL",
@@ -79,6 +80,7 @@
     "TINDE.OL",
     "POLAR.OL",
     "ENERG.OL",
+    "OUTLT.OL",
     "WSTEP.OL",
     "AKRBP.OL",
     "VOIM.OL",
@@ -367,9 +369,9 @@
     },
     {
       "ticker": "CTUS.OL",
-      "market_data_as_of": null,
+      "market_data_as_of": "2026-12-18",
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18"
+      "reason": "insufficient_indicator_warmup"
     },
     {
       "ticker": "CYVIZ.OL",
@@ -471,7 +473,7 @@
       "ticker": "JIN.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-28"
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18"
     },
     {
       "ticker": "KCC.OL",
@@ -576,12 +578,6 @@
       "reason": "insufficient_indicator_warmup"
     },
     {
-      "ticker": "OUTLT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18"
-    },
-    {
       "ticker": "POL.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -648,12 +644,6 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18"
     },
     {
-      "ticker": "STST.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18"
-    },
-    {
       "ticker": "SWON.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -691,35 +681,35 @@
     }
   ],
   "observation_dates": {
-    "2026-12-18": 218
+    "2026-12-18": 221
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "market_status": "degraded",
   "news_coverage": {
     "Oslo Bors": {
-      "attempted": 36,
-      "failed": 36,
+      "attempted": 37,
+      "failed": 37,
       "stocks_with_items": 0
     },
     "Yahoo Finance": {
-      "attempted": 36,
-      "failed": 36,
+      "attempted": 37,
+      "failed": 37,
       "stocks_with_items": 0
     },
     "Google News": {
-      "attempted": 36,
-      "failed": 8,
-      "stocks_with_items": 7
+      "attempted": 37,
+      "failed": 5,
+      "stocks_with_items": 8
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-18T23:15:45.990576+00:00",
+  "dashboard_generated_at": "2026-12-19T02:45:54.931008+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 4,
     "SELL": 3,
     "BUY-watch": 12,
-    "SELL-watch": 17
+    "SELL-watch": 18
   }
 }
