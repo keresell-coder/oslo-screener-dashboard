@@ -2,7 +2,7 @@
   "schema": "oslo_screener.health.v1",
   "snapshot_id": "b938b64fe04c4cddb02f5beeded1c8f1",
   "generated_at": "2026-12-19T09:42:05Z",
-  "evaluated_at": "2026-12-21T19:16:53.873253+00:00",
+  "evaluated_at": "2026-12-21T21:12:37.221359+00:00",
   "market_data_as_of": "2026-12-18",
   "expected_session": "2026-12-21",
   "valid_until": "2026-12-22T16:45:00+01:00",
@@ -1784,7 +1784,7 @@
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-21T19:16:53.873253+00:00",
+  "dashboard_generated_at": "2026-12-21T21:12:37.221359+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 0,
