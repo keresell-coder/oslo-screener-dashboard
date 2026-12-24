@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "899d7ed495b640b0bbbe4761167b8d49",
-  "generated_at": "2026-12-24T10:57:35Z",
-  "evaluated_at": "2026-12-24T22:04:47.341825+00:00",
+  "snapshot_id": "fd669201a6ce4d65953ec1e9160b97ec",
+  "generated_at": "2026-12-24T23:52:09Z",
+  "evaluated_at": "2026-12-24T23:53:30.323207+00:00",
   "market_data_as_of": "2026-12-23",
   "expected_session": "2026-12-23",
   "valid_until": "2026-12-28T16:45:00+01:00",
@@ -497,12 +497,12 @@
     },
     "Google News": {
       "attempted": 57,
-      "failed": 4,
+      "failed": 0,
       "stocks_with_items": 12
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-24T22:04:47.341825+00:00",
+  "dashboard_generated_at": "2026-12-24T23:53:30.323207+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 4,
