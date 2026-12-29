@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "e1815775565d4fc7a460aee7517c316d",
-  "generated_at": "2026-12-29T02:47:48Z",
-  "evaluated_at": "2026-12-29T02:48:52.994786+00:00",
+  "snapshot_id": "40e63cf5186d494f904660bd5619ed59",
+  "generated_at": "2026-12-29T05:04:37Z",
+  "evaluated_at": "2026-12-29T05:05:38.545369+00:00",
   "market_data_as_of": "2026-12-28",
   "expected_session": "2026-12-28",
   "valid_until": "2026-12-29T16:45:00+01:00",
@@ -14,13 +14,13 @@
   "coverage": {
     "universe_count": 286,
     "received_count": 286,
-    "current": 236,
+    "current": 235,
     "stale": 0,
     "missing": 0,
-    "invalid": 50,
-    "current_ratio": 0.8251748251748252,
+    "invalid": 51,
+    "current_ratio": 0.8216783216783217,
     "min_current_ratio": 0.0034965034965034965,
-    "actionable_count": 236
+    "actionable_count": 235
   },
   "eligible_tickers": [
     "GIGA.OL",
@@ -213,7 +213,6 @@
     "ABG.OL",
     "AFK.OL",
     "FFSB.OL",
-    "SALME.OL",
     "VOW.OL",
     "YAR.OL",
     "GENT.OL",
@@ -520,6 +519,12 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
     },
     {
+      "ticker": "SALME.OL",
+      "market_data_as_of": null,
+      "data_status": "invalid",
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
+    },
+    {
       "ticker": "SBNOR.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -541,7 +546,7 @@
       "ticker": "SWON.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
+      "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27"
     },
     {
       "ticker": "TRSB.OL",
@@ -563,7 +568,7 @@
     }
   ],
   "observation_dates": {
-    "2026-12-28": 240
+    "2026-12-28": 239
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
@@ -581,12 +586,12 @@
     },
     "Google News": {
       "attempted": 68,
-      "failed": 1,
+      "failed": 3,
       "stocks_with_items": 14
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-29T02:48:52.994786+00:00",
+  "dashboard_generated_at": "2026-12-29T05:05:38.545369+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 3,
