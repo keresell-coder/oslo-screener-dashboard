@@ -238,8 +238,8 @@
         <h1>Oslo Screener Dashboard</h1>
         <div class="header-meta">
             Screener data: 29 December 2026<br>
-          Source generated: 30 Dec 2026 01:09 UTC<br>
-          Generated: 30 Dec 2026 01:11 UTC
+          Source generated: 30 Dec 2026 03:53 UTC<br>
+          Generated: 30 Dec 2026 03:54 UTC
           &nbsp;·&nbsp; Source: GitHub Pages (degraded; completed session 2026-12-29; current observations 228/286)
         </div>
       </div>
@@ -738,6 +738,8 @@
         <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
       
         <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GIGA.OL&amp;region=US&amp;lang=en-US</p>
+      
+        <p class="news-error">⚠ Google News unavailable: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22GIGA%22+Oslo+Bors+stock&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</p>
       
     
 
@@ -3601,6 +3603,8 @@
       
         <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=HERMA.OL&amp;region=US&amp;lang=en-US</p>
       
+        <p class="news-error">⚠ Google News unavailable: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22HERMA%22+Oslo+Bors+stock&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</p>
+      
     
 
     <div class="news-manual-link">
@@ -3997,24 +4001,7 @@
     <div class="news-label">News — last 14 days</div>
 
     
-      
-      <div class="news-item">
-        <span class="news-age age-new">
-          NEW
-        </span>
-        <div class="news-body">
-          <div class="news-title">
-            <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE95Ui1Sak9fUUF0TUw4eU1HN2tRTUV5Y1FiM19pZ3dyTjNfNEY4enAwYXRreFFaZEJVM1I5aGVsNDM5MDhadnFqQ3l3NWRiYkg1R0p5dld2SnM5YXdBaTFsc2VXYnYwWi1YQWJEMVdn?oc=5" target="_blank" rel="noopener">Stolt-Nielsen Ltd (SNI.OL) | Stock Price &amp; Latest News - Reuters</a>
-          </div>
-          <div class="news-source">
-            Google News
-            
-              · <time>24 Dec 2026</time>
-            
-          </div>
-        </div>
-      </div>
-      
+      <p class="no-news">News coverage is incomplete; absence of headlines is not evidence of no relevant events.</p>
     
 
     
@@ -4022,6 +4009,8 @@
         <p class="news-error">⚠ Oslo Bors unavailable: Expecting value: line 1 column 1 (char 0)</p>
       
         <p class="news-error">⚠ Yahoo Finance unavailable: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SOMA.OL&amp;region=US&amp;lang=en-US</p>
+      
+        <p class="news-error">⚠ Google News unavailable: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SOMA%22%20Oslo%20Bors%20stock&amp;hl=en&amp;gl=US&amp;ceid=US:en</p>
       
     
 
@@ -5755,11 +5744,11 @@
     </div>
     
     <div class="source-row">
-      <span class="dot-ok">
-        ●
+      <span class="dot-fail">
+        ✕
       </span>
       <span>Google News RSS</span>
-      <span class="source-detail">— 0/63 failed; 15 with dated items</span>
+      <span class="source-detail">— 3/63 failed; 14 with dated items</span>
     </div>
     
     <div class="source-row">
@@ -5790,7 +5779,7 @@
 
 </main>
 <script>
-const renderedSnapshot = "68c6e185618b4c4ebcb165acca0df125";
+const renderedSnapshot = "15981e23cbd6433296b6813eefe6b28a";
 const banner = document.getElementById('trust-banner');
 const initialBanner = banner.innerHTML;
 async function verifyObservationHealth() {
