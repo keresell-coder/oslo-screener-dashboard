@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "e18e7989317d4a5385b7d2b940740d3e",
-  "generated_at": "2026-12-31T00:51:19Z",
-  "evaluated_at": "2026-12-31T00:52:18.191469+00:00",
+  "snapshot_id": "baf16c9813414fd3ace422cbe6d004de",
+  "generated_at": "2026-12-31T04:02:17Z",
+  "evaluated_at": "2026-12-31T04:03:26.408752+00:00",
   "market_data_as_of": "2026-12-30",
   "expected_session": "2026-12-30",
   "valid_until": "2027-01-04T16:45:00+01:00",
@@ -14,13 +14,13 @@
   "coverage": {
     "universe_count": 286,
     "received_count": 286,
-    "current": 221,
+    "current": 223,
     "stale": 0,
     "missing": 0,
-    "invalid": 65,
-    "current_ratio": 0.7727272727272727,
+    "invalid": 63,
+    "current_ratio": 0.7797202797202797,
     "min_current_ratio": 0.0034965034965034965,
-    "actionable_count": 221
+    "actionable_count": 223
   },
   "eligible_tickers": [
     "KLDVK.OL",
@@ -89,9 +89,11 @@
     "AIX.OL",
     "VOIM.OL",
     "LOKO.OL",
+    "STRO.OL",
     "AFISH.OL",
     "ABTEC.OL",
     "HDLY.OL",
+    "INDCT.OL",
     "HUDL.OL",
     "BCS.OL",
     "CAVEN.OL",
@@ -403,12 +405,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18"
     },
     {
-      "ticker": "INDCT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
-    },
-    {
       "ticker": "INIFY.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -613,12 +609,6 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
     },
     {
-      "ticker": "STRO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
-    },
-    {
       "ticker": "SWON.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -638,7 +628,7 @@
     }
   ],
   "observation_dates": {
-    "2026-12-30": 225
+    "2026-12-30": 227
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
@@ -657,11 +647,11 @@
     "Google News": {
       "attempted": 61,
       "failed": 0,
-      "stocks_with_items": 17
+      "stocks_with_items": 15
     }
   },
   "macro_news_status": "unavailable",
-  "dashboard_generated_at": "2026-12-31T00:52:18.191469+00:00",
+  "dashboard_generated_at": "2026-12-31T04:03:26.408752+00:00",
   "source": "GitHub Pages",
   "signal_counts": {
     "BUY": 4,
